@@ -7,4 +7,8 @@ to
 Calculations of fusebits via http://www.engbedded.com/fusecalc/  
 documentation https://www.allaboutcircuits.com/projects/atmega328p-fuse-bits-and-an-external-crystal-oscillator/
   
-<EEPROM.h> : https://www.microchip.com/webdoc/AVRLibcReferenceManual/group__avr__eeprom.html    
+<EEPROM.h>: https://www.microchip.com/webdoc/AVRLibcReferenceManual/group__avr__eeprom.html
+
+https://www.arduino.cc/en/Tutorial/ArduinoISP  
+https://www.arduino.cc/en/Hacking/Bootloader  
+https://github.com/arduino/ArduinoCore-avr
