@@ -5,4 +5,6 @@ For default settings this means the following change:
 to 
 `high_fuses=0xDE`. Requires recompilation of bootloader.  
 Calculations of fusebits via http://www.engbedded.com/fusecalc/  
-documentation https://www.allaboutcircuits.com/projects/atmega328p-fuse-bits-and-an-external-crystal-oscillator/  
+documentation https://www.allaboutcircuits.com/projects/atmega328p-fuse-bits-and-an-external-crystal-oscillator/
+  
+<EEPROM.h> : https://www.microchip.com/webdoc/AVRLibcReferenceManual/group__avr__eeprom.html    
