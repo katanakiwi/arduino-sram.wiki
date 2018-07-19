@@ -3,4 +3,6 @@ Set the high fuse bit #3 to low.
 For default settings this means the following change:
 `high_fuses=0xD6` 
 to 
-`high_fuses=0xDE`. Requires recompilation of bootloader.
+`high_fuses=0xDE`. Requires recompilation of bootloader.  
+Calculations of fusebits via http://www.engbedded.com/fusecalc/  
+documentation https://www.allaboutcircuits.com/projects/atmega328p-fuse-bits-and-an-external-crystal-oscillator/  
